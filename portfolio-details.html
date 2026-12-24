@@ -187,6 +187,32 @@
           ["GitHub", "https://github.com/AbdulazeezAde/Air-Quality-Project"]
         ]
       },
+      "credit-risk-scoring": {
+        title: "Beacon - Consumer Credit Decisioning Platform",
+        category: "Credit Risk ML",
+        image: "assets/img/portfolio/details/credit-risk-scoring.png",
+        fallbackImage: "assets/img/portfolio/details/credit-risk-scoring.png",
+        imageAlt: "Beacon credit risk decisioning platform Decision Studio preview",
+        imageSource: "Screenshot of the live Beacon Decision Studio dashboard at credit-risk-scoring-0mw3.onrender.com.",
+        summary: "A consumer credit decisioning platform for a fictional bank, built on public benchmark datasets. It combines a calibrated LightGBM probability-of-default model and TreeSHAP reason codes with policy and affordability overlays, profit-frontier strategy simulation, a behavioural collections queue, and a governance pack, all served through one FastAPI backend and a React + TypeScript dashboard.",
+        info: {
+          "Category": "Credit Risk ML",
+          "Focus": "Real-time PD scoring, policy overlays, strategy simulation, and collections",
+          "Stack": "Python, LightGBM, scikit-learn, TreeSHAP, FastAPI, React, TypeScript, Docker",
+          "Data": "Kaggle Credit Risk Dataset (underwriting) and UCI Default of Credit Card Clients (behavioural)",
+          "Status": "Live demo and public repository"
+        },
+        sections: [
+          ["Problem", "Lenders need more than a risk score: a decision has to apply affordability and policy rules, explain itself clearly, show its profit trade-off, and fit inside a governance story. Beacon explores that full workflow in one platform while staying transparent about its benchmark data and illustrative assumptions."],
+          ["Approach", "An offline ML pipeline trains a LightGBM champion with Platt calibration and 300-850 scorecard scaling, alongside a WOE logistic challenger and a raw logistic baseline. A FastAPI layer adds policy cutoffs, loan-to-income and payment-to-income overlays, stressed pricing, expected-profit economics, TreeSHAP reason codes, holdout strategy simulation, experiment sample-size planning, and a prioritised collections queue. A React + TypeScript dashboard exposes all of it."],
+          ["Results", "On the 6,517-account underwriting holdout, the champion reaches an AUC of 0.9011, Gini of 0.8021, KS of 0.6475, and Brier score of 0.0810, with mean predicted PD of 21.81% against 21.82% observed. The behavioural model reaches an AUC of 0.7813 on its 6,000-account holdout. Under the baseline policy, 52.59% of applicants are approved at a 5.95% actual default rate and about $456K expected profit, and Strategy Lab makes the approval-versus-profit frontier visible."],
+          ["What it demonstrates", "End-to-end ML engineering and credit-risk modelling: calibration, challenger benchmarking, explainability, decision policy, unit economics, fairness screens, CI/CD, Docker deployment, and clearly stated limitations, using public benchmark data."]
+        ],
+        links: [
+          ["Live App", "https://credit-risk-scoring-0mw3.onrender.com"],
+          ["GitHub", "https://github.com/AbdulazeezAde/credit-risk-scoring"]
+        ]
+      },
       "identity-verification": {
         title: "Identity Verification Engine",
         category: "Backend Systems",

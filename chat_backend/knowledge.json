@@ -150,6 +150,41 @@
       "url": "https://github.com/AbdulazeezAde/Air-Quality-Project"
     },
     {
+      "name": "Beacon - Consumer Credit Decisioning Platform",
+      "aliases": [
+        "credit risk",
+        "credit-risk-scoring",
+        "credit risk scoring",
+        "credit risk project",
+        "beacon",
+        "credit decisioning"
+      ],
+      "category": "Credit Risk ML",
+      "summary": "Consumer credit decisioning platform for a fictional bank, combining calibrated LightGBM probability-of-default models, affordability and policy overlays, TreeSHAP reason codes, profit-frontier strategy simulation, a collections queue, and a governance pack behind one FastAPI service and a React dashboard.",
+      "stack": [
+        "Python",
+        "LightGBM",
+        "Scikit-learn",
+        "TreeSHAP",
+        "FastAPI",
+        "React",
+        "TypeScript",
+        "Docker"
+      ],
+      "details": [
+        "Underwriting champion (LightGBM with Platt calibration) reaches AUC 0.9011 on the 6,517-account holdout, with mean predicted PD of 21.81% against 21.82% observed.",
+        "Challenger benchmark includes a WOE logistic scorecard and a raw logistic regression baseline.",
+        "Policy layer applies score cutoffs, loan-to-income and payment-to-income overlays, stressed pricing, expected-profit economics, and a full decision trace.",
+        "TreeSHAP contributions are converted into additive score-point impacts and customer-facing reason codes.",
+        "Strategy Lab simulates policy presets on the holdout and visualises the approval-versus-profit frontier.",
+        "Behavioural model (AUC 0.7813) drives a prioritised collections and retention queue with segments and treatment recommendations.",
+        "Governance pack includes a model card, fairness screens (four-fifths rule), data-quality checks, and stated limitations.",
+        "Built on public benchmark datasets (Kaggle Credit Risk Dataset and UCI Default of Credit Card Clients) with illustrative assumptions; not a production credit model.",
+        "Live demo: https://credit-risk-scoring-0mw3.onrender.com"
+      ],
+      "url": "https://github.com/AbdulazeezAde/credit-risk-scoring"
+    },
+    {
       "name": "Identity Verification Engine",
       "aliases": [
         "identity verification",
